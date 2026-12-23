@@ -1,5 +1,6 @@
 # ShopEasy - E-Commerce Storefront (Advanced)
 
+live link: https://maha-ecommerce-store.onrender.com
 A responsive online store built with React and the free [Fake Store API](https://fakestoreapi.com).
 
 **Live demo:** <add your Vercel / Netlify link here>
